@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #E8E7E5;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #507E65;
+            color: white;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+
+        .header h2 {
+            font-size: 1.5em;
+        }
+
+        .profile {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 40px;
+            background-color: #fff;
+            border-radius: 10px;
+            margin-top: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 5px solid #507E65;
+        }
+
+        .profile .bio {
+            max-width: 800px;
+        }
+
+        .bio p {
+            font-size: 1.2em;
+            color: #555;
+        }
+
+        .section {
+            margin-top: 40px;
+        }
+
+        .section h2 {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #507E65;
+            display: inline-block;
+        }
+
+        .skills, .achievements, .projects {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .skills ul, .achievements ul, .projects ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .skills ul li, .achievements ul li, .projects ul li {
+            background-color: #f0f0f0;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        .contact {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+        .contact form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input, .contact textarea {
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .contact input[type="submit"] {
+            background-color: #507E65;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact input[type="submit"]:hover {
+            background-color: #507E65;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1>Krishna Mishra</h1>
+            <h2>First-Year Computer Science Student</h2>
+        </div>
+
+        <!-- Profile Section -->
+        <div class="profile">
+            <img src="C:\Users\Krishna\Desktop\html\passport size photo.jpeg" alt="Krishna Photo">
+            <div class="bio">
+                <p>Hello! I'm Krishna, a passionate first-year Computer Science student at Symbiosis University. I am deeply interested in software development, problem-solving, and learning new technologies. I'm always eager to explore new projects and improve my skills as I progress through my CS journey.</p>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>Programming Languages: C, Python, JavaScript</li>
+                <li>Web Development: HTML, CSS, JavaScript</li>
+                <li>Version Control: Git, GitHub</li>
+                <li>Problem-Solving & Algorithms</li>
+            </ul>
+        </div>
+
+        <!-- Achievements Section -->
+        <div class="section achievements">
+            <h2>Achievements</h2>
+            <ul>
+                <li>Dean's List - First Semester</li>
+                <li>Hackathon Participant - ABC Hackathon 2023</li>
+                <li>Certificate in Python Programming from Coursera</li>
+            </ul>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="section projects">
+            <h2>Projects</h2>
+            <ul>
+                <li>Personal Portfolio Website (HTML, CSS, JavaScript)</li>
+                <li>Simple Calculator App (Python)</li>
+                <li>Tic-Tac-Toe Game (C++)</li>
+            </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="section contact">
+            <h2>Contact</h2>
+            <form action="#">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer">
+            <p>&copy; 2024 Krishna Mishra. All Rights Reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
